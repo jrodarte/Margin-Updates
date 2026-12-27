@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "2.1.34-dev",
-  "apkUrl": "https://github.com/jrodarte/Margin-Updates/releases/download/v2.1.34-dev/margin-latest.apk",
-  "changelog": "Fixes the update check in Settings and at launch by using the public Margin update feed."
+  "versionCode": 55,
+  "versionName": "2.1.35-dev",
+  "apkUrl": "https://github.com/jrodarte/Margin-Updates/releases/download/v2.1.35-dev/margin-latest.apk",
+  "changelog": "Confusion Compass is on by default for new studies. Tap Compass → Learning goals to save and switch goals per book, even offline. Existing preferences are preserved. Switching goals clears stale Sharpen replies, and failed saves keep your draft."
 }
