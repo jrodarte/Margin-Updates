@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "2.1.35-dev",
-  "apkUrl": "https://github.com/jrodarte/Margin-Updates/releases/download/v2.1.35-dev/margin-latest.apk",
-  "changelog": "Confusion Compass is on by default for new studies. Tap Compass → Learning goals to save and switch goals per book, even offline. Existing preferences are preserved. Switching goals clears stale Sharpen replies, and failed saves keep your draft."
+  "versionCode": 56,
+  "versionName": "2.1.36-dev",
+  "apkUrl": "https://github.com/jrodarte/Margin-Updates/releases/download/v2.1.36-dev/margin-latest.apk",
+  "changelog": "Write beside passages in either margin or both. Notes follow the text as you resize, and crowded notes point back to their anchors. Search the Marginalia Digest or export it as a PDF. Canvas questions can now be deleted with Undo."
 }
