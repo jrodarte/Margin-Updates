@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "2.1.37-dev",
-  "apkUrl": "https://github.com/jrodarte/Margin-Updates/releases/download/v2.1.37-dev/margin-latest.apk",
-  "changelog": "Choose Link sentence and drag from the text into a writing margin. The underline follows the sentence across line breaks, and diagonal links keep your note where you wrote it. Connect still links a single word."
+  "versionCode": 58,
+  "versionName": "2.1.38-dev",
+  "apkUrl": "https://github.com/jrodarte/Margin-Updates/releases/download/v2.1.38-dev/margin-latest.apk",
+  "changelog": "Drag a writing margin divider to preview its width. The page adjusts when you let go, and your handwriting keeps its size. Save three favorite pens, highlight text in your notes, and use the lasso to move or recolor ink."
 }
